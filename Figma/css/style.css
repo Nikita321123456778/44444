@@ -1,0 +1,85 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+    line-height: 1.6;
+}
+
+.header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px;
+}
+
+.header h1 {
+    margin: 0;
+    margin-bottom: 15px;
+}
+
+.menu {
+    background-color: #34495e;
+    padding: 10px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin-right: 25px;
+    font-size: 16px;
+}
+
+.main {
+    background-color: #ecf0f1;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.price {
+    background-color: white;
+    padding: 30px;
+    margin: 20px;
+}
+
+.price-list {
+    max-width: 600px;
+}
+
+.price-item {
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+}
+
+.price-name {
+    font-weight: bold;
+}
+
+.price-cost {
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+.contact {
+    background-color: white;
+    padding: 30px;
+    margin: 20px;
+}
+
+.contact-info {
+    max-width: 600px;
+}
+
+.footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+h2 {
+    color: #2c3e50;
+    margin-top: 0;
+}
